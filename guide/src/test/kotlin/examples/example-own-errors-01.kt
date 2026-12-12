@@ -23,7 +23,7 @@ value class LceRaise<E>(val raise: Raise<Lce<E, Nothing>>) : Raise<Lce<E, Nothin
 }
 
 @OptIn(ExperimentalTypeInference::class)
-inline fun <E, A> lce(@BuilderInference block: LceRaise<E>.() -> A): Lce<E, A> =
+inline fun <E, A> lce(block: LceRaise<E>.() -> A): Lce<E, A> =
   recover({ Lce.Content(block(LceRaise(this))) }) { e: Lce<E, Nothing> -> e }
 
 fun example() {

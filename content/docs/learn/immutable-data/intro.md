@@ -56,12 +56,12 @@ example above might be improved using optics.
 :::note Where to find it
 
 Immutable data manipulation with optics is available through the `arrow-optics` library,
-and the corresponding compiler plug-in.
+and the corresponding compiler plugin.
 
 :::
 
 The easiest way to start with Arrow Optics is through its compiler
-plug-in. After [adding it to your build](../../quickstart/setup/#additional-setup-for-optics)
+plugin. After [adding it to your build](../../quickstart/setup/#plugin-for-optics)
 you just need to mark each class for which you want optics generated
 with the `@optics` annotation.
 
@@ -82,7 +82,7 @@ This is due to limitations in KSP itself.
 
 :::
 
-The plug-in generates optics for each field, available under the class name.
+The plugin generates optics for each field, available under the class name.
 For example, `Person.address` is the optic focusing on the `address` field.
 Furthermore, you can create optics that focus on nested fields using the
 same dot notation you're used to. In this case,
