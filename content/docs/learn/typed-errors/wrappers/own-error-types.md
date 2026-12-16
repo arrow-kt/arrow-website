@@ -50,7 +50,7 @@ We wrap the `block` in an `Lce.Content` value and return any encountered `Lce<E,
 
 ```kotlin
 @OptIn(ExperimentalTypeInference::class)
-inline fun <E, A> lce(@BuilderInference block: LceRaise<E>.() -> A): Lce<E, A> =
+inline fun <E, A> lce(block: LceRaise<E>.() -> A): Lce<E, A> =
   recover({ Lce.Content(block(LceRaise(this))) }) { e: Lce<E, Nothing> -> e }
 ```
 
@@ -85,7 +85,7 @@ fun <E, A> Lce<E, A>.bind(): A =  when (this) {
   Lce.Loading -> raise(Lce.Loading)
 }
 
-inline fun <E, A> lce(@BuilderInference block: Raise<Lce<E, Nothing>>.() -> A): Lce<E, A> =
+inline fun <E, A> lce(block: Raise<Lce<E, Nothing>>.() -> A): Lce<E, A> =
   recover({ Lce.Content(block(this)) }) { e: Lce<E, Nothing> -> e }
 ```
 

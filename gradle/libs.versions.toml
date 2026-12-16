@@ -1,9 +1,9 @@
 [versions]
 coroutines = "1.11.0"
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 knit = "0.5.1"
-arrow = "2.3.0.1"
+arrow = "2.4.0"
 kotlinKafka = "0.4.1"
 cache4k = "0.14.0"
 quiver = "2.0.0"
